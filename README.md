@@ -28,10 +28,9 @@ Sole owner of the stack for a 15-store retail chain — backend, frontend, mobil
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [**Sift**](https://github.com/Drew-Chase/sift) | Disk usage analyzer with a virtualized tree view | Rust · Iced |
-| [**Quay**](https://github.com/Drew-Chase/quay) | SFTP/FTP client that doesn't feel like 2004 | Rust · Iced |
-| [**FFNodes**](https://github.com/Drew-Chase/ffnodes) | Distributed FFmpeg batch processor | Rust · Axum · gRPC |
-| [**TAVRN**](https://github.com/Drew-Chase/tavrn) | cargo-generate template: Tauri + Actix + Vite + React | Rust · TypeScript |
+| [**Lodestone**](https://lodestonelauncher.com) | Free, open-source Minecraft launcher — instance management, mod discovery, co-op sync, cloud sync | Rust · Tauri · React |
+| [**Obsidian**](https://github.com/Drew-Chase/obsidian) | Self-hosted Minecraft server panel — spin up and manage servers from one dashboard | Rust · React · Docker |
+| [**Playarr**](https://github.com/Drew-Chase/playarr) | Self-hosted media dashboard unifying Plex, Sonarr, Radarr, TMDB, and download clients — with watch parties | Rust · Actix · React |
 
 <sub>Full list on my [repositories](https://github.com/Drew-Chase?tab=repositories) page.</sub>
 
