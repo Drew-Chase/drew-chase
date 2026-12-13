@@ -28,8 +28,8 @@ Sole owner of the stack for a 15-store retail chain — backend, frontend, mobil
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [**Lodestone**](https://lodestonelauncher.com) | Free, open-source Minecraft launcher — instance management, mod discovery, co-op sync, cloud sync | Rust · Tauri · React |
-| [**Obsidian**](https://github.com/Drew-Chase/obsidian) | Self-hosted Minecraft server panel — spin up and manage servers from one dashboard | Rust · React · Docker |
+| [**Lodestone**](https://github.com/Drew-Chase/lodestone-minecraft-launcher) | Cross-platform Minecraft launcher with a fully native UI — instances, mod discovery across Modrinth/CurseForge/FTB, co-op sync | Rust · Iced |
+| [**Obsidian**](https://github.com/Drew-Chase/obsidian-server-panel) | Self-hostable Minecraft server panel — one native binary with a web UI, REST API, SFTP, backups, and world maps | Rust · Actix · React |
 | [**Playarr**](https://github.com/Drew-Chase/playarr) | Self-hosted media dashboard unifying Plex, Sonarr, Radarr, TMDB, and download clients — with watch parties | Rust · Actix · React |
 
 <sub>Full list on my [repositories](https://github.com/Drew-Chase?tab=repositories) page.</sub>
